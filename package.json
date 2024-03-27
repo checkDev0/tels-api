@@ -1,14 +1,14 @@
 {
-  "name": "at-api",
+  "name": "tels-api",
   "version": "1.0.0",
-  "description": "at api",
+  "description": "tels api",
   "main": "index.js",
   "engines": {
     "node": "18"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon index.js",
+    "start": "node init && nodemon index.js",
     "postinstall": "npx prisma generate"
   },
   "keywords": [],
